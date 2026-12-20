@@ -121,7 +121,7 @@ button{font:inherit}
     <h1>PEPE</h1>
     <p>Plan personalizado · Alimentación & entrenamiento</p>
     <div class="stats">
-      <div class="stat"><strong>85,3 kg</strong><span>Peso inicial</span></div>
+      <div class="stat"><strong>85,3 kg</strong><span>Peso actual</span></div>
       <div class="stat"><strong>1,86 m</strong><span>Altura</span></div>
       <div class="stat"><strong>4×</strong><span>Entreno / semana</span></div>
     </div>
@@ -142,7 +142,7 @@ button{font:inherit}
 <section id="food" class="screen">
   <div class="topbar">
     <button class="back" onclick="openSection('home')">‹</button>
-    <div><div class="page-title">Alimentación</div><div class="page-sub">28/10/2026 → 10/11/2026 · 4 días de entrenamiento</div></div>
+    <div><div class="page-title">Alimentación</div><div class="page-sub">DICIEMBRE PREPA5 · 4 días de entrenamiento</div></div>
   </div>
 
   <div class="day-tabs">
@@ -226,36 +226,31 @@ button{font:inherit}
 <script>
 const plan = {
 training:[
-["08:45","VINAGRE DE MANZANA","Antes del desayuno",["15 ml vinagre de manzana sin filtrar."]],
 ["09:00","COMIDA 1","Desayuno · elige una opción",[
 "<b>Opción A:</b> Café (opcional); 300 ml bebida de almendras Zero; 30 g batido ISO; 100 g copos de avena sin gluten; 120 g quark 0 % o yogur natural High Protein sin lactosa; 80 g plátano; canela.",
 "<b>Opción B:</b> Café (opcional); 200 ml bebida de almendras Zero; 100 g (3 rebanadas) pan de molde de cereales sin gluten, tostado; 3 huevos; 35 g jamón curado sin azúcar; 100 g piña en su jugo.",
 "<b>Suplementos:</b> 2 perlas Omega-3 + 1 cápsula Vitamina C."
 ]],
-["13:45","VINAGRE DE MANZANA","Antes de la comida",["15 ml vinagre de manzana sin filtrar."]],
 ["14:00","COMIDA 2","Ensalada + hidratos + proteína",[
 "50 g canónigos.",
-"80 g tomate + 80 g aguacate.",
-"300 g patata pesada en crudo (280 g en cocido), o 60 g arroz vaporizado/jazmín o pasta sin gluten pesada en seco (150 g en cocido).",
+"80 g tomate.",
+"80 g aguacate.",
+"300 g patata pesada en crudo (280 g en cocido); o 60 g arroz vaporizado o jazmín; o pasta sin gluten pesada en seco (150 g en cocido).",
 "180 g carne roja magra, pechuga de pollo/pavo o lomo magro pesado en cocido; o 150 g atún/salmón al natural.",
-"5 g AOVE."
+"5 g AOVE.",
+"<b>Antes de la comida:</b> 15 ml vinagre de manzana sin filtrar."
 ]],
 ["18:00","PRE-ENTRENO","Batido + fruta",[
 "40 g ISO sin lactosa.",
 "300 ml bebida de almendras Zero.",
 "200 g mango o piña.",
-"<b>Suplementos:</b> 1.500 mg L-carnitina; 1 cápsula sinefrina; 600 mg NAC; 600 mg Potasio Boi-K; 1 g sal."
+"<b>Suplementos:</b> 1.500 mg L-carnitina; 1 cápsula Sinefrina; 600 mg NAC; 600 mg Potasio Boi-K; 1 g sal.",
+"<b>Antes del pre-entreno:</b> 15 ml vinagre de manzana sin filtrar."
 ]],
-["21:00","COMIDA 4 · POST","Legumbres/arroz o tortellini + proteína",[
-"<b>Opción A:</b> 150 g guisantes/lentejas pesados en cocido.",
-"80 g arroz vaporizado/jazmín o pasta sin gluten pesada en seco (200 g en cocido).",
-"180 g carne roja magra pesada en crudo.",
-"5 g AOVE.",
-"<b>Opción B:</b> 150 g salteado de verduras pesado en crudo.",
-"150 g tortellini rellenos de ricotta y espinacas o carne, pesados en crudo.",
-"180 g carne roja/pollo/pavo/lomo magro pesado en crudo, o 230 g filetes de dorada/merluza/tilapia pesados en crudo.",
-"5 g AOVE.",
-"<b>Suplementos:</b> 5 g Creatina Monohidrato + 375 mg Magnesio."
+["21:00","COMIDA 4 · POST","Cena post-entrenamiento · elige una opción",[
+"<b>Opción A:</b> 150 g guisantes/lentejas pesados en cocido; 80 g arroz vaporizado o jazmín o pasta sin gluten pesada en seco (200 g en cocido); 180 g carne roja magra pesada en crudo; 5 g AOVE.",
+"<b>Opción B:</b> 150 g salteado de verduras pesado en crudo; 150 g tortellini rellenos de ricotta y espinacas o carne pesados en crudo; 180 g carne roja/pollo/pavo/lomo magro pesado en crudo o 230 g filetes de dorada/merluza/tilapia pesados en crudo; 5 g AOVE.",
+"<b>Suplementos:</b> 5 g Creatine Monohydrate + 375 mg Magnesio."
 ]],
 ["22:00","ANTES DE DORMIR","Yogur + fruta",[
 "120 g (1 unidad) yogur natural High Protein sin lactosa.",
@@ -274,15 +269,15 @@ rest:[
 "150 g salteado de verduras pesado en crudo.",
 "80 g pasta sin gluten pesada en seco (200 g en cocido).",
 "180 g carne roja magra, pechuga de pollo/pavo o lomo magro pesado en cocido.",
-"50 g pesto. Ingredientes para 4 raciones de 50 g: 60 g albahaca fresca; 40 g piñones; 50 g parmesano rallado; 1 diente de ajo pequeño; 70 ml AOVE; sal.",
-"<b>Suplementos:</b> 5 g Creatina Monohidrato + 375 mg Magnesio."
+"50 g de pesto. Ingredientes para 4 raciones de 50 g: 60 g albahaca fresca; 40 g piñones; 50 g parmesano rallado; 1 diente de ajo pequeño; 70 ml AOVE; sal.",
+"<b>Suplementos:</b> 5 g Creatine Monohydrate + 375 mg Magnesio."
 ]],
 ["18:00","COMIDA 4","Batido + avena + fruta",[
 "Café (opcional).",
 "40 g batido ISO sin lactosa.",
 "60 g copos de avena.",
 "20 g semillas de chía.",
-"100 g arándanos, piña o mango, o 2 kiwis."
+"100 g arándanos o piña o mango o 2 kiwis."
 ]],
 ["21:00","COMIDA 4","Caldo + wraps de pollo",[
 "300 ml caldo de ave.",
